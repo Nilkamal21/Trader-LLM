@@ -1,0 +1,45 @@
+:root {
+  font-family: 'Space Mono', 'Fira Code', 'Courier New', Monaco, monospace;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #cbd5e1;
+  background-color: #030405;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #040507;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.007) 50%, transparent 50%);
+  background-size: 100% 6px;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar styled for terminal systems */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020304;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}

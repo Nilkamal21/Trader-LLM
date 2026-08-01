@@ -1,0 +1,1337 @@
+{
+  "prices": [
+    100.0,
+    102.0,
+    105.0,
+    106.0,
+    108.0,
+    65.0,
+    48.0,
+    40.0,
+    52.0,
+    61.0,
+    70.0,
+    78.0,
+    84.0,
+    88.0,
+    92.0,
+    96.0
+  ],
+  "logs": [
+    {
+      "round": 1,
+      "current_price": 102.0,
+      "best_bid": 101.5,
+      "best_ask": 102.5,
+      "total_trades": 3,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [
+        {
+          "headline": "SIM Surges on Breakthrough Battery Supply Deal",
+          "sentiment": "bullish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 7900,
+          "holdings": 120,
+          "portfolio_value": 20140.0,
+          "pnl": 140.0,
+          "last_reasoning": "Strong upward momentum detected. Buying."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 12100,
+          "holdings": 80,
+          "portfolio_value": 20260.0,
+          "pnl": 260.0,
+          "last_reasoning": "Price is overextended. Lightening holdings."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 8900,
+          "holdings": 110,
+          "portfolio_value": 20120.0,
+          "pnl": 120.0,
+          "last_reasoning": "Missed the move, FOMO buying!"
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 6900,
+          "holdings": 130,
+          "portfolio_value": 20160.0,
+          "pnl": 160.0,
+          "last_reasoning": "SIM is trending. Let's pump it!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 16000,
+          "holdings": 90,
+          "portfolio_value": 25180.0,
+          "pnl": 180.0,
+          "last_reasoning": "Posting tight spreads."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 94800,
+          "holdings": 1050,
+          "portfolio_value": 201900.0,
+          "pnl": 1900.0,
+          "last_reasoning": "Accumulating bulk block position."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20200.0,
+          "pnl": 200.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20200.0,
+          "pnl": 200.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 2,
+      "current_price": 105.0,
+      "best_bid": 104.5,
+      "best_ask": 105.5,
+      "total_trades": 6,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 7900,
+          "holdings": 120,
+          "portfolio_value": 20500.0,
+          "pnl": 500.0,
+          "last_reasoning": "Strong upward momentum detected. Buying."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 12100,
+          "holdings": 80,
+          "portfolio_value": 20500.0,
+          "pnl": 500.0,
+          "last_reasoning": "Price is overextended. Lightening holdings."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 8900,
+          "holdings": 110,
+          "portfolio_value": 20450.0,
+          "pnl": 450.0,
+          "last_reasoning": "Missed the move, FOMO buying!"
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 6900,
+          "holdings": 130,
+          "portfolio_value": 20550.0,
+          "pnl": 550.0,
+          "last_reasoning": "SIM is trending. Let's pump it!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 16000,
+          "holdings": 90,
+          "portfolio_value": 25450.0,
+          "pnl": 450.0,
+          "last_reasoning": "Posting tight spreads."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 94800,
+          "holdings": 1050,
+          "portfolio_value": 205050.0,
+          "pnl": 5050.0,
+          "last_reasoning": "Accumulating bulk block position."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20500.0,
+          "pnl": 500.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20500.0,
+          "pnl": 500.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 3,
+      "current_price": 106.0,
+      "best_bid": 105.5,
+      "best_ask": 106.5,
+      "total_trades": 9,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 7900,
+          "holdings": 120,
+          "portfolio_value": 20620.0,
+          "pnl": 620.0,
+          "last_reasoning": "Strong upward momentum detected. Buying."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 12100,
+          "holdings": 80,
+          "portfolio_value": 20580.0,
+          "pnl": 580.0,
+          "last_reasoning": "Price is overextended. Lightening holdings."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 8900,
+          "holdings": 110,
+          "portfolio_value": 20560.0,
+          "pnl": 560.0,
+          "last_reasoning": "Missed the move, FOMO buying!"
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 6900,
+          "holdings": 130,
+          "portfolio_value": 20680.0,
+          "pnl": 680.0,
+          "last_reasoning": "SIM is trending. Let's pump it!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 16000,
+          "holdings": 90,
+          "portfolio_value": 25540.0,
+          "pnl": 540.0,
+          "last_reasoning": "Posting tight spreads."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 94800,
+          "holdings": 1050,
+          "portfolio_value": 206100.0,
+          "pnl": 6100.0,
+          "last_reasoning": "Accumulating bulk block position."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20600.0,
+          "pnl": 600.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20600.0,
+          "pnl": 600.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 4,
+      "current_price": 108.0,
+      "best_bid": 107.5,
+      "best_ask": 108.5,
+      "total_trades": 12,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 7900,
+          "holdings": 120,
+          "portfolio_value": 20860.0,
+          "pnl": 860.0,
+          "last_reasoning": "Strong upward momentum detected. Buying."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 12100,
+          "holdings": 80,
+          "portfolio_value": 20740.0,
+          "pnl": 740.0,
+          "last_reasoning": "Price is overextended. Lightening holdings."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 8900,
+          "holdings": 110,
+          "portfolio_value": 20780.0,
+          "pnl": 780.0,
+          "last_reasoning": "Missed the move, FOMO buying!"
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 6900,
+          "holdings": 130,
+          "portfolio_value": 20940.0,
+          "pnl": 940.0,
+          "last_reasoning": "SIM is trending. Let's pump it!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 16000,
+          "holdings": 90,
+          "portfolio_value": 25720.0,
+          "pnl": 720.0,
+          "last_reasoning": "Posting tight spreads."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 94800,
+          "holdings": 1050,
+          "portfolio_value": 208200.0,
+          "pnl": 8200.0,
+          "last_reasoning": "Accumulating bulk block position."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20800.0,
+          "pnl": 800.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 20800.0,
+          "pnl": 800.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 5,
+      "current_price": 65.0,
+      "best_bid": 64.5,
+      "best_ask": 65.5,
+      "total_trades": 15,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [
+        {
+          "headline": "SIM Faces Regulatory Probe Over Internal Safety Checks",
+          "sentiment": "bearish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "sell",
+        "llm_priya": "buy",
+        "llm_raj": "sell",
+        "llm_influencer": "sell",
+        "llm_mm": "make",
+        "llm_whale": "sell",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 11100,
+          "holdings": 70,
+          "portfolio_value": 15650.0,
+          "pnl": -4350.0,
+          "last_reasoning": "Upward trend broken. Exiting position."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 9500,
+          "holdings": 120,
+          "portfolio_value": 17300.0,
+          "pnl": -2700.0,
+          "last_reasoning": "Extreme discount. Buying blood in the streets."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 14500,
+          "holdings": 0,
+          "portfolio_value": 14500.0,
+          "pnl": -5500.0,
+          "last_reasoning": "CRASH INCOMING! PANIC SELL EVERYTHING!"
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 12400,
+          "holdings": 50,
+          "portfolio_value": 15650.0,
+          "pnl": -4350.0,
+          "last_reasoning": "Sentiment turned toxic. Unloading SIM."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 13500,
+          "holdings": 150,
+          "portfolio_value": 23250.0,
+          "pnl": -1750.0,
+          "last_reasoning": "Supporting buy book at deep levels."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 101000,
+          "holdings": 950,
+          "portfolio_value": 162750.0,
+          "pnl": -37250.0,
+          "last_reasoning": "Rebalancing risk profile under threat."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 16500.0,
+          "pnl": -3500.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 16500.0,
+          "pnl": -3500.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 6,
+      "current_price": 48.0,
+      "best_bid": 47.5,
+      "best_ask": 48.5,
+      "total_trades": 18,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [
+        {
+          "headline": "Panic Selling Grips SIM Stock After Analyst Downgrade",
+          "sentiment": "bearish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "sell",
+        "llm_priya": "buy",
+        "llm_raj": "sell",
+        "llm_influencer": "sell",
+        "llm_mm": "make",
+        "llm_whale": "sell",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 11100,
+          "holdings": 70,
+          "portfolio_value": 14460.0,
+          "pnl": -5540.0,
+          "last_reasoning": "Upward trend broken. Exiting position."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 9500,
+          "holdings": 120,
+          "portfolio_value": 15260.0,
+          "pnl": -4740.0,
+          "last_reasoning": "Extreme discount. Buying blood in the streets."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 14500,
+          "holdings": 0,
+          "portfolio_value": 14500.0,
+          "pnl": -5500.0,
+          "last_reasoning": "CRASH INCOMING! PANIC SELL EVERYTHING!"
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 12400,
+          "holdings": 50,
+          "portfolio_value": 14800.0,
+          "pnl": -5200.0,
+          "last_reasoning": "Sentiment turned toxic. Unloading SIM."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 13500,
+          "holdings": 150,
+          "portfolio_value": 20700.0,
+          "pnl": -4300.0,
+          "last_reasoning": "Supporting buy book at deep levels."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 101000,
+          "holdings": 950,
+          "portfolio_value": 146600.0,
+          "pnl": -53400.0,
+          "last_reasoning": "Rebalancing risk profile under threat."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 14800.0,
+          "pnl": -5200.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 14800.0,
+          "pnl": -5200.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 7,
+      "current_price": 40.0,
+      "best_bid": 39.5,
+      "best_ask": 40.5,
+      "total_trades": 21,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "sell",
+        "llm_priya": "buy",
+        "llm_raj": "sell",
+        "llm_influencer": "sell",
+        "llm_mm": "make",
+        "llm_whale": "sell",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 11100,
+          "holdings": 70,
+          "portfolio_value": 13900.0,
+          "pnl": -6100.0,
+          "last_reasoning": "Upward trend broken. Exiting position."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 9500,
+          "holdings": 120,
+          "portfolio_value": 14300.0,
+          "pnl": -5700.0,
+          "last_reasoning": "Extreme discount. Buying blood in the streets."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 14500,
+          "holdings": 0,
+          "portfolio_value": 14500.0,
+          "pnl": -5500.0,
+          "last_reasoning": "CRASH INCOMING! PANIC SELL EVERYTHING!"
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 12400,
+          "holdings": 50,
+          "portfolio_value": 14400.0,
+          "pnl": -5600.0,
+          "last_reasoning": "Sentiment turned toxic. Unloading SIM."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 13500,
+          "holdings": 150,
+          "portfolio_value": 19500.0,
+          "pnl": -5500.0,
+          "last_reasoning": "Supporting buy book at deep levels."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 101000,
+          "holdings": 950,
+          "portfolio_value": 139000.0,
+          "pnl": -61000.0,
+          "last_reasoning": "Rebalancing risk profile under threat."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 14000.0,
+          "pnl": -6000.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 14000.0,
+          "pnl": -6000.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 8,
+      "current_price": 52.0,
+      "best_bid": 51.5,
+      "best_ask": 52.5,
+      "total_trades": 24,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [
+        {
+          "headline": "Whale Fund Buys SIM Support Levels, Declaring Price Oversold",
+          "sentiment": "bullish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 14220.0,
+          "pnl": -5780.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 16180.0,
+          "pnl": -3820.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 14140.0,
+          "pnl": -5860.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 14180.0,
+          "pnl": -5820.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 22700.0,
+          "pnl": -2300.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 145200.0,
+          "pnl": -54800.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 15200.0,
+          "pnl": -4800.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 15200.0,
+          "pnl": -4800.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 9,
+      "current_price": 61.0,
+      "best_bid": 60.5,
+      "best_ask": 61.5,
+      "total_trades": 27,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 15210.0,
+          "pnl": -4790.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 16990.0,
+          "pnl": -3010.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 14320.0,
+          "pnl": -5680.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 14990.0,
+          "pnl": -5010.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 23600.0,
+          "pnl": -1400.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 155100.0,
+          "pnl": -44900.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 16100.0,
+          "pnl": -3900.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 16100.0,
+          "pnl": -3900.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 10,
+      "current_price": 70.0,
+      "best_bid": 69.5,
+      "best_ask": 70.5,
+      "total_trades": 30,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 16200.0,
+          "pnl": -3800.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 17800.0,
+          "pnl": -2200.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 14500.0,
+          "pnl": -5500.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 15800.0,
+          "pnl": -4200.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 24500.0,
+          "pnl": -500.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 165000.0,
+          "pnl": -35000.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 17000.0,
+          "pnl": -3000.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 17000.0,
+          "pnl": -3000.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 11,
+      "current_price": 78.0,
+      "best_bid": 77.5,
+      "best_ask": 78.5,
+      "total_trades": 33,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [
+        {
+          "headline": "SIM CEO Announces Reorg, Reaffirming Strong Q3 Earnings Guidance",
+          "sentiment": "bullish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 17080.0,
+          "pnl": -2920.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 18520.0,
+          "pnl": -1480.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 14660.0,
+          "pnl": -5340.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 16520.0,
+          "pnl": -3480.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 25300.0,
+          "pnl": 300.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 173800.0,
+          "pnl": -26200.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 17800.0,
+          "pnl": -2200.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 17800.0,
+          "pnl": -2200.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 12,
+      "current_price": 84.0,
+      "best_bid": 83.5,
+      "best_ask": 84.5,
+      "total_trades": 36,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 17740.0,
+          "pnl": -2260.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 19060.0,
+          "pnl": -940.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 14780.0,
+          "pnl": -5220.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 17060.0,
+          "pnl": -2940.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 25900.0,
+          "pnl": 900.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 180400.0,
+          "pnl": -19600.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 18400.0,
+          "pnl": -1600.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 18400.0,
+          "pnl": -1600.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 13,
+      "current_price": 88.0,
+      "best_bid": 87.5,
+      "best_ask": 88.5,
+      "total_trades": 39,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 18180.0,
+          "pnl": -1820.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 19420.0,
+          "pnl": -580.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 14860.0,
+          "pnl": -5140.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 17420.0,
+          "pnl": -2580.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 26300.0,
+          "pnl": 1300.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 184800.0,
+          "pnl": -15200.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 18800.0,
+          "pnl": -1200.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 18800.0,
+          "pnl": -1200.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 14,
+      "current_price": 92.0,
+      "best_bid": 91.5,
+      "best_ask": 92.5,
+      "total_trades": 42,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 18620.0,
+          "pnl": -1380.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 19780.0,
+          "pnl": -220.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 14940.0,
+          "pnl": -5060.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 17780.0,
+          "pnl": -2220.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 26700.0,
+          "pnl": 1700.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 189200.0,
+          "pnl": -10800.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 19200.0,
+          "pnl": -800.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 19200.0,
+          "pnl": -800.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    },
+    {
+      "round": 15,
+      "current_price": 96.0,
+      "best_bid": 95.5,
+      "best_ask": 96.5,
+      "total_trades": 45,
+      "round_trades_count": 3,
+      "orders_submitted_count": 8,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "hold",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "hold",
+        "noise_2": "hold"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 8500,
+          "holdings": 110,
+          "portfolio_value": 19060.0,
+          "pnl": -940.0,
+          "last_reasoning": "Support confirmed. Buying reversal."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 11500,
+          "holdings": 90,
+          "portfolio_value": 20140.0,
+          "pnl": 140.0,
+          "last_reasoning": "Taking profits on contrarian buys."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 13100,
+          "holdings": 20,
+          "portfolio_value": 15020.0,
+          "pnl": -4980.0,
+          "last_reasoning": "Relieved the crash stopped. Standing aside."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 9500,
+          "holdings": 90,
+          "portfolio_value": 18140.0,
+          "pnl": -1860.0,
+          "last_reasoning": "Dip buyers are here. SIM is back!"
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 17500,
+          "holdings": 100,
+          "portfolio_value": 27100.0,
+          "pnl": 2100.0,
+          "last_reasoning": "Capturing premium spread in recovery."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 88000,
+          "holdings": 1100,
+          "portfolio_value": 193600.0,
+          "pnl": -6400.0,
+          "last_reasoning": "Adding size to oversold levels."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 19600.0,
+          "pnl": -400.0,
+          "last_reasoning": "Monitoring market spreads."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 10000,
+          "holdings": 100,
+          "portfolio_value": 19600.0,
+          "pnl": -400.0,
+          "last_reasoning": "Monitoring market spreads."
+        }
+      }
+    }
+  ]
+}

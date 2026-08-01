@@ -1,0 +1,1327 @@
+{
+  "prices": [
+    100.0,
+    104.0,
+    108.0,
+    112.0,
+    116.0,
+    120.0,
+    124.0,
+    128.0,
+    132.0,
+    136.0,
+    140.0,
+    144.0,
+    148.0,
+    152.0,
+    156.0,
+    160.0
+  ],
+  "logs": [
+    {
+      "round": 1,
+      "current_price": 104.0,
+      "best_bid": 103.5,
+      "best_ask": 104.5,
+      "total_trades": 4,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [
+        {
+          "headline": "SIM Announces Blockbuster Earnings Q2 Outlook",
+          "sentiment": "bullish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 20600.0,
+          "pnl": 600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21120.0,
+          "pnl": 1120.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 20600.0,
+          "pnl": 600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 20600.0,
+          "pnl": 600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 27200.0,
+          "pnl": 2200.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 20600.0,
+          "pnl": -179400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 20600.0,
+          "pnl": 600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 20600.0,
+          "pnl": 600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 2,
+      "current_price": 108.0,
+      "best_bid": 107.5,
+      "best_ask": 108.5,
+      "total_trades": 8,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21200.0,
+          "pnl": 1200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21240.0,
+          "pnl": 1240.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21200.0,
+          "pnl": 1200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21200.0,
+          "pnl": 1200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 27400.0,
+          "pnl": 2400.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21200.0,
+          "pnl": -178800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21200.0,
+          "pnl": 1200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21200.0,
+          "pnl": 1200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 3,
+      "current_price": 112.0,
+      "best_bid": 111.5,
+      "best_ask": 112.5,
+      "total_trades": 12,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21800.0,
+          "pnl": 1800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21360.0,
+          "pnl": 1360.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21800.0,
+          "pnl": 1800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21800.0,
+          "pnl": 1800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 27600.0,
+          "pnl": 2600.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21800.0,
+          "pnl": -178200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21800.0,
+          "pnl": 1800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 21800.0,
+          "pnl": 1800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 4,
+      "current_price": 116.0,
+      "best_bid": 115.5,
+      "best_ask": 116.5,
+      "total_trades": 16,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 22400.0,
+          "pnl": 2400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21480.0,
+          "pnl": 1480.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 22400.0,
+          "pnl": 2400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 22400.0,
+          "pnl": 2400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 27800.0,
+          "pnl": 2800.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 22400.0,
+          "pnl": -177600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 22400.0,
+          "pnl": 2400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 22400.0,
+          "pnl": 2400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 5,
+      "current_price": 120.0,
+      "best_bid": 119.5,
+      "best_ask": 120.5,
+      "total_trades": 20,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23000.0,
+          "pnl": 3000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21600.0,
+          "pnl": 1600.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23000.0,
+          "pnl": 3000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23000.0,
+          "pnl": 3000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 28000.0,
+          "pnl": 3000.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23000.0,
+          "pnl": -177000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23000.0,
+          "pnl": 3000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23000.0,
+          "pnl": 3000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 6,
+      "current_price": 124.0,
+      "best_bid": 123.5,
+      "best_ask": 124.5,
+      "total_trades": 24,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23600.0,
+          "pnl": 3600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21720.0,
+          "pnl": 1720.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23600.0,
+          "pnl": 3600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23600.0,
+          "pnl": 3600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 28200.0,
+          "pnl": 3200.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23600.0,
+          "pnl": -176400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23600.0,
+          "pnl": 3600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 23600.0,
+          "pnl": 3600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 7,
+      "current_price": 128.0,
+      "best_bid": 127.5,
+      "best_ask": 128.5,
+      "total_trades": 28,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24200.0,
+          "pnl": 4200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21840.0,
+          "pnl": 1840.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24200.0,
+          "pnl": 4200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24200.0,
+          "pnl": 4200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 28400.0,
+          "pnl": 3400.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24200.0,
+          "pnl": -175800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24200.0,
+          "pnl": 4200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24200.0,
+          "pnl": 4200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 8,
+      "current_price": 132.0,
+      "best_bid": 131.5,
+      "best_ask": 132.5,
+      "total_trades": 32,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [
+        {
+          "headline": "SIM Upgraded to Strong Buy at Goldman Sachs",
+          "sentiment": "bullish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24800.0,
+          "pnl": 4800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 21960.0,
+          "pnl": 1960.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24800.0,
+          "pnl": 4800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24800.0,
+          "pnl": 4800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 28600.0,
+          "pnl": 3600.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24800.0,
+          "pnl": -175200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24800.0,
+          "pnl": 4800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 24800.0,
+          "pnl": 4800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 9,
+      "current_price": 136.0,
+      "best_bid": 135.5,
+      "best_ask": 136.5,
+      "total_trades": 36,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 25400.0,
+          "pnl": 5400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 22080.0,
+          "pnl": 2080.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 25400.0,
+          "pnl": 5400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 25400.0,
+          "pnl": 5400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 28800.0,
+          "pnl": 3800.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 25400.0,
+          "pnl": -174600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 25400.0,
+          "pnl": 5400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 25400.0,
+          "pnl": 5400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 10,
+      "current_price": 140.0,
+      "best_bid": 139.5,
+      "best_ask": 140.5,
+      "total_trades": 40,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26000.0,
+          "pnl": 6000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 22200.0,
+          "pnl": 2200.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26000.0,
+          "pnl": 6000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26000.0,
+          "pnl": 6000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 29000.0,
+          "pnl": 4000.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26000.0,
+          "pnl": -174000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26000.0,
+          "pnl": 6000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26000.0,
+          "pnl": 6000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 11,
+      "current_price": 144.0,
+      "best_bid": 143.5,
+      "best_ask": 144.5,
+      "total_trades": 44,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26600.0,
+          "pnl": 6600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 22320.0,
+          "pnl": 2320.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26600.0,
+          "pnl": 6600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26600.0,
+          "pnl": 6600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 29200.0,
+          "pnl": 4200.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26600.0,
+          "pnl": -173400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26600.0,
+          "pnl": 6600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 26600.0,
+          "pnl": 6600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 12,
+      "current_price": 148.0,
+      "best_bid": 147.5,
+      "best_ask": 148.5,
+      "total_trades": 48,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27200.0,
+          "pnl": 7200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 22440.0,
+          "pnl": 2440.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27200.0,
+          "pnl": 7200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27200.0,
+          "pnl": 7200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 29400.0,
+          "pnl": 4400.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27200.0,
+          "pnl": -172800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27200.0,
+          "pnl": 7200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27200.0,
+          "pnl": 7200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 13,
+      "current_price": 152.0,
+      "best_bid": 151.5,
+      "best_ask": 152.5,
+      "total_trades": 52,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27800.0,
+          "pnl": 7800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 22560.0,
+          "pnl": 2560.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27800.0,
+          "pnl": 7800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27800.0,
+          "pnl": 7800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 29600.0,
+          "pnl": 4600.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27800.0,
+          "pnl": -172200.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27800.0,
+          "pnl": 7800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 27800.0,
+          "pnl": 7800.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 14,
+      "current_price": 156.0,
+      "best_bid": 155.5,
+      "best_ask": 156.5,
+      "total_trades": 56,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [
+        {
+          "headline": "SIM Secures Exclusive Patent for Superconducting Polymers",
+          "sentiment": "bullish"
+        }
+      ],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 28400.0,
+          "pnl": 8400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 22680.0,
+          "pnl": 2680.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 28400.0,
+          "pnl": 8400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 28400.0,
+          "pnl": 8400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 29800.0,
+          "pnl": 4800.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 28400.0,
+          "pnl": -171600.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 28400.0,
+          "pnl": 8400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 28400.0,
+          "pnl": 8400.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    },
+    {
+      "round": 15,
+      "current_price": 160.0,
+      "best_bid": 159.5,
+      "best_ask": 160.5,
+      "total_trades": 60,
+      "round_trades_count": 4,
+      "orders_submitted_count": 10,
+      "news": [],
+      "decisions": {
+        "llm_mike": "buy",
+        "llm_priya": "sell",
+        "llm_raj": "buy",
+        "llm_influencer": "buy",
+        "llm_mm": "make",
+        "llm_whale": "buy",
+        "noise_1": "buy",
+        "noise_2": "buy"
+      },
+      "agents": {
+        "llm_mike": {
+          "name": "Momentum Mike",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 29000.0,
+          "pnl": 9000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_priya": {
+          "name": "Contrarian Priya",
+          "cash": 18000,
+          "holdings": 30,
+          "portfolio_value": 22800.0,
+          "pnl": 2800.0,
+          "last_reasoning": "Overvalued. Hard contrarian sell."
+        },
+        "llm_raj": {
+          "name": "Panic Raj",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 29000.0,
+          "pnl": 9000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_influencer": {
+          "name": "Influencer Bot",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 29000.0,
+          "pnl": 9000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "llm_mm": {
+          "name": "Market Maker Max",
+          "cash": 22000,
+          "holdings": 50,
+          "portfolio_value": 30000.0,
+          "pnl": 5000.0,
+          "last_reasoning": "Providing liquidity against buying tidal wave."
+        },
+        "llm_whale": {
+          "name": "Whale Fund",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 29000.0,
+          "pnl": -171000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_1": {
+          "name": "Noise Trader 1",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 29000.0,
+          "pnl": 9000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        },
+        "noise_2": {
+          "name": "Noise Trader 2",
+          "cash": 5000,
+          "holdings": 150,
+          "portfolio_value": 29000.0,
+          "pnl": 9000.0,
+          "last_reasoning": "Pumping on stellar growth prospects."
+        }
+      }
+    }
+  ]
+}
