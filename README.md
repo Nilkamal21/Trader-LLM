@@ -23,33 +23,39 @@ The interface is styled as a professional, high-contrast Stock Trading Terminal 
 
 ## 🏗️ System Architecture
 
-```mermaid
-graph TD
-    %% Frontend Group
-    subgraph Frontend [React / Vite Terminal Dashboard]
-        Dashboard[App.jsx] --> |1. Controls API| REST[FastAPI REST Router]
-        Dashboard --> |2. Connect socket| WS_Conn[WebSocket Connection]
-        Dashboard --> |3. View Analytics| AnalyticsUI[Research & Analytics Page]
-    end
-
-    %% Backend Group
-    subgraph Backend [FastAPI Service - Port 8000]
-        REST --> API_Ctrl[POST /api/start & POST /api/pause & POST /api/reset]
-        WS_Conn --> WS_Mgr[WebSocket Manager]
-    end
-
-    %% Simulation Engine Group
-    subgraph Engine [Simulation Engine & Agents]
-        Sim_Mgr[Simulation Manager] --> |Manages Background Tasks| Loop[Simulation Loop]
-        Loop --> |Sequential Threads| Agents[8-10 LLM & Rule Agents]
-        Agents --> |Submit Orders| Book[Limit Order Book]
-        Book --> |Execute Trades| State[Simulation State]
-        State --> |Capture Summary Logs| State
-    end
-
-    API_Ctrl --> Sim_Mgr
-    Sim_Mgr --> |Broadcast update packet| WS_Mgr
-    WS_Mgr --> |Live stream /ws| Dashboard
+```text
+                 +---------------------------------------------+
+                 |       VITE REACT TERMINAL DASHBOARD         |
+                 |  - Live Price Chart   - Depth Book Lists    |
+                 |  - Chronological Feed - Agent registry P&L  |
+                 +-------+-----------------------------^-------+
+                         |                             |
+                 1. HTTP controls API             2. WS connection
+                         |                             |
+                         v                             |
+                 +-------+-----------------------------+-------+
+                 |            FASTAPI BACKEND SERVICE          |
+                 |  - POST /api/start, /pause, /reset, /speed  |
+                 |  - WebSocket Broadcasting Connection        |
+                 +-------+-----------------------------^-------+
+                         |                             |
+                 3. Control Switches            4. Broadcast Packet
+                         |                             |
+                         v                             |
+                 +-------+-----------------------------+-------+
+                 |         SIMULATION ENGINE MANAGER           |
+                 |                                             |
+                 |   +-------------------------------------+   |
+                 |   |           Simulation Loop           |   |
+                 |   +--+-------------------------------+--+   |
+                 |      |                               |      |
+                 |   5. Parallel LLM Query      6. Match Orders|
+                 |      v                               v      |
+                 |   +------------------+       +-----------+  |
+                 |   | 8-10 LLM Agents  |       | Limit Book|  |
+                 |   | and Rule Bots    |       | Engine    |  |
+                 |   +------------------+       +-----------+  |
+                 +---------------------------------------------+
 ```
 
 ---
